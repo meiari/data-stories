@@ -1,0 +1,13 @@
+{
+  "ember_global.csv": "https://files.ember-energy.org/public-downloads/generation/outputs/release_generation_yearly_global.csv",
+  "wb_age_test.json": "https://api.worldbank.org/v2/country/JPN/indicator/SP.POP.0004.MA;SP.POP.80UP.MA?source=16&format=json&date=1960:2023&per_page=20000",
+  "wb_bubbles.json": "https://api.worldbank.org/v2/country/JPN;CHN;IND;USA;GBR;DEU;FRA;BRA;MEX;ZAF;NGA;ETH;IDN;KOR;VNM;BGD;AUS;RUS;TUR;EGY/indicator/NY.GDP.PCAP.PP.KD;SP.DYN.LE00.IN;SP.POP.TOTL?source=2&format=json&date=1990:2023&per_page=20000",
+  "wb_countries.json": "https://api.worldbank.org/v2/country/JPN;CHN;IND;USA;GBR;DEU;FRA;BRA;MEX;ZAF;NGA;ETH;IDN;KOR;VNM;BGD;AUS;RUS;TUR;EGY?format=json&per_page=1000",
+  "wb_pyramid.json": "https://api.worldbank.org/v2/country/JPN/indicator/SP.POP.0004.MA;SP.POP.0509.MA;SP.POP.1014.MA;SP.POP.1519.MA;SP.POP.2024.MA;SP.POP.2529.MA;SP.POP.3034.MA;SP.POP.3539.MA;SP.POP.4044.MA;SP.POP.4549.MA;SP.POP.5054.MA;SP.POP.5559.MA;SP.POP.6064.MA;SP.POP.6569.MA;SP.POP.7074.MA;SP.POP.7579.MA;SP.POP.80UP.MA;SP.POP.0004.FE;SP.POP.0509.FE;SP.POP.1014.FE;SP.POP.1519.FE;SP.POP.2024.FE;SP.POP.2529.FE;SP.POP.3034.FE;SP.POP.3539.FE;SP.POP.4044.FE;SP.POP.4549.FE;SP.POP.5054.FE;SP.POP.5559.FE;SP.POP.6064.FE;SP.POP.6569.FE;SP.POP.7074.FE;SP.POP.7579.FE;SP.POP.80UP.FE?source=16&format=json&date=1960:2023&per_page=20000",
+  "wb_pyramid_total.json": "https://api.worldbank.org/v2/country/JPN/indicator/SP.POP.TOTL;SP.POP.TOTL.MA.IN;SP.POP.TOTL.FE.IN?source=2&format=json&date=1960:2023&per_page=20000",
+  "wb_age_metadata.json": "https://api.worldbank.org/v2/indicator/SP.POP.0004.MA?format=json",
+  "wb_gdp_metadata.json": "https://api.worldbank.org/v2/indicator/NY.GDP.PCAP.PP.KD?format=json",
+  "wb_life_metadata.json": "https://api.worldbank.org/v2/indicator/SP.DYN.LE00.IN?format=json",
+  "wb_population_metadata.json": "https://api.worldbank.org/v2/indicator/SP.POP.TOTL?format=json",
+  "ember_methodology.pdf": "https://files.ember-energy.org/public-downloads/ember_electricity_data_methodology.pdf"
+}

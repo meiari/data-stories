@@ -1,0 +1,17 @@
+node_modules/
+dist/
+out/
+.vite/
+*.log
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.DS_Store
+__pycache__/
+*.pyc
+test-results/
+playwright-report/
+artifacts/
+assets/fonts/.subset-corpus.txt

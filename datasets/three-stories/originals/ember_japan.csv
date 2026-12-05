@@ -1,0 +1,642 @@
+Area,ISO 3 code,Year,Area type,Electricity source,Is aggregated source,Generation (TWh),Generation YoY change (TWh),Generation YoY change (%),Share of generation (%),Share of generation YoY change (% points),Capacity (GW),Emissions (MtCO2e),Emissions YoY change (MtCO2e),Emissions YoY change (%),Share of emissions (%),Emissions intensity (gCO2e/kWh),Continent,Ember region,EU member,OECD member,G20 member,G7 member,ASEAN member
+Japan,JPN,1985,Country or economy,Solar,False,0.0,,,0.0,,,0.0,,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Wind,False,0.0,,,0.0,,,0.0,,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Hydro,False,82.87,,,12.333,,,1.969,,,0.696,23.76,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Bioenergy,False,12.7,,,1.89,,,2.746,,,0.971,216.22,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Nuclear,False,159.58,,,23.748,,,0.836,,,0.296,5.239,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Coal,False,100.68,,,14.983,,,83.975,,,29.703,834.078,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Gas,False,129.78,,,19.314,,,70.576,,,24.963,543.813,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Other fossil,False,186.35,,,27.732,,,122.618,,,43.371,657.998,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Wind and solar,True,0.0,,,0.0,,,0.0,,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,"Hydro, bioenergy and other renewables",True,95.57,,,14.223,,,4.715,,,1.668,49.336,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Renewables,True,95.57,,,14.223,,,4.715,,,1.668,49.336,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Clean,True,255.15,,,37.971,,,5.55,,,1.963,21.752,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Fossil,True,416.81,,,62.029,,,277.169,,,98.037,664.977,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Total generation,True,671.96,,,100.0,,,282.719,,,100.0,420.738,Asia,Asia,False,True,True,True,False
+Japan,JPN,1985,Country or economy,Demand,True,671.96,,,100.0,,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Solar,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Wind,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Hydro,False,80.82,-2.05,-2.474,11.949,-0.384,,1.92,-0.049,-2.489,0.68,23.756,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Bioenergy,False,13.8,1.1,8.661,2.04,0.15,,2.984,0.238,8.667,1.057,216.232,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Nuclear,False,165.37,5.79,3.628,24.45,0.702,,0.866,0.03,3.589,0.307,5.237,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Coal,False,100.2,-0.48,-0.477,14.815,-0.168,,83.575,-0.4,-0.476,29.612,834.082,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Gas,False,132.72,2.94,2.265,19.623,0.309,,72.174,1.598,2.264,25.573,543.807,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Other fossil,False,183.45,-2.9,-1.556,27.123,-0.609,,120.71,-1.908,-1.556,42.77,657.999,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Wind and solar,True,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,"Hydro, bioenergy and other renewables",True,94.62,-0.95,-0.994,13.99,-0.233,,4.904,0.189,4.008,1.738,51.828,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Renewables,True,94.62,-0.95,-0.994,13.99,-0.233,,4.904,0.189,4.008,1.738,51.828,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Clean,True,259.99,4.84,1.897,38.44,0.469,,5.77,0.22,3.964,2.044,22.193,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Fossil,True,416.37,-0.44,-0.106,61.56,-0.469,,276.459,-0.71,-0.256,97.956,663.974,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Total generation,True,676.36,4.4,0.655,100.0,0.0,,282.229,-0.49,-0.173,100.0,417.276,Asia,Asia,False,True,True,True,False
+Japan,JPN,1986,Country or economy,Demand,True,676.36,4.4,0.655,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Solar,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Wind,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Hydro,False,74.79,-6.03,-7.461,10.401,-1.548,,1.777,-0.143,-7.448,0.593,23.76,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Bioenergy,False,14.79,0.99,7.174,2.057,0.017,,3.198,0.214,7.172,1.067,216.227,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Nuclear,False,188.6,23.23,14.047,26.228,1.778,,0.988,0.122,14.088,0.33,5.239,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Coal,False,109.0,8.8,8.782,15.158,0.343,,90.915,7.34,8.783,30.345,834.083,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Gas,False,137.13,4.41,3.323,19.07,-0.553,,74.573,2.399,3.324,24.89,543.812,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Other fossil,False,194.77,11.32,6.171,27.086,-0.037,,128.159,7.449,6.171,42.776,658.002,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Wind and solar,True,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,"Hydro, bioenergy and other renewables",True,89.58,-5.04,-5.327,12.458,-1.532,,4.975,0.071,1.448,1.661,55.537,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Renewables,True,89.58,-5.04,-5.327,12.458,-1.532,,4.975,0.071,1.448,1.661,55.537,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Clean,True,278.18,18.19,6.996,38.686,0.246,,5.962,0.192,3.328,1.99,21.432,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Fossil,True,440.9,24.53,5.891,61.314,-0.246,,293.646,17.187,6.217,98.01,666.015,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Total generation,True,719.08,42.72,6.316,100.0,0.0,,299.608,17.379,6.158,100.0,416.655,Asia,Asia,False,True,True,True,False
+Japan,JPN,1987,Country or economy,Demand,True,719.08,42.72,6.316,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Solar,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Wind,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Hydro,False,90.29,15.5,20.725,11.979,1.578,,2.145,0.368,20.709,0.667,23.757,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Bioenergy,False,15.99,1.2,8.114,2.121,0.064,,3.457,0.259,8.099,1.075,216.198,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Nuclear,False,173.9,-14.7,-7.794,23.072,-3.156,,0.911,-0.077,-7.794,0.283,5.239,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Coal,False,113.73,4.73,4.339,15.089,-0.069,,94.86,3.945,4.339,29.486,834.081,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Gas,False,143.87,6.74,4.915,19.087,0.017,,78.238,3.665,4.915,24.319,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Other fossil,False,215.96,21.19,10.879,28.652,1.566,,142.102,13.943,10.879,44.171,658.001,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Wind and solar,True,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,"Hydro, bioenergy and other renewables",True,106.28,16.7,18.643,14.1,1.642,,5.602,0.627,12.603,1.741,52.71,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Renewables,True,106.28,16.7,18.643,14.1,1.642,,5.602,0.627,12.603,1.741,52.71,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Clean,True,280.18,2.0,0.719,37.172,-1.514,,6.513,0.551,9.242,2.024,23.246,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Fossil,True,473.56,32.66,7.408,62.828,1.514,,315.199,21.553,7.34,97.975,665.595,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Total generation,True,753.74,34.66,4.82,100.0,0.0,,321.712,22.104,7.378,100.0,426.821,Asia,Asia,False,True,True,True,False
+Japan,JPN,1988,Country or economy,Demand,True,753.74,34.66,4.82,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Solar,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Wind,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Hydro,False,91.74,1.45,1.606,11.471,-0.508,,2.18,0.035,1.632,0.636,23.763,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Bioenergy,False,17.05,1.06,6.629,2.132,0.011,,3.686,0.229,6.624,1.075,216.188,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Nuclear,False,185.81,11.91,6.849,23.233,0.161,,0.973,0.062,6.806,0.284,5.237,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Coal,False,118.49,4.76,4.185,14.816,-0.273,,98.83,3.97,4.185,28.832,834.079,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Gas,False,151.66,7.79,5.415,18.963,-0.124,,82.474,4.236,5.414,24.06,543.809,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Other fossil,False,235.01,19.05,8.821,29.385,0.733,,154.637,12.535,8.821,45.113,658.002,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Wind and solar,True,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,"Hydro, bioenergy and other renewables",True,108.79,2.51,2.362,13.603,-0.497,,5.866,0.264,4.713,1.711,53.92,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Renewables,True,108.79,2.51,2.362,13.603,-0.497,,5.866,0.264,4.713,1.711,53.92,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Clean,True,294.6,14.42,5.147,36.836,-0.336,,6.839,0.326,5.005,1.995,23.215,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Fossil,True,505.16,31.6,6.673,63.164,0.336,,335.941,20.742,6.581,98.005,665.019,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Total generation,True,799.76,46.02,6.106,100.0,0.0,,342.78,21.068,6.549,100.0,428.604,Asia,Asia,False,True,True,True,False
+Japan,JPN,1989,Country or economy,Demand,True,799.76,46.02,6.106,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Solar,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Wind,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Hydro,False,86.89,-4.85,-5.287,9.857,-1.614,,2.065,-0.115,-5.275,0.524,23.766,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Bioenergy,False,11.34,-5.71,-33.49,1.286,-0.846,,2.452,-1.234,-33.478,0.622,216.226,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Nuclear,False,194.57,8.76,4.714,22.073,-1.16,,1.019,0.046,4.728,0.259,5.237,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Coal,False,121.12,2.63,2.22,13.74,-1.076,,101.024,2.194,2.22,25.63,834.082,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Gas,False,175.6,23.94,15.785,19.921,0.958,,95.493,13.019,15.786,24.226,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Other fossil,False,291.97,56.96,24.237,33.122,3.737,,192.116,37.479,24.237,48.74,657.999,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Wind and solar,True,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,"Hydro, bioenergy and other renewables",True,98.23,-10.56,-9.707,11.144,-2.459,,4.516,-1.35,-23.014,1.146,45.974,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Renewables,True,98.23,-10.56,-9.707,11.144,-2.459,,4.516,-1.35,-23.014,1.146,45.974,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Clean,True,292.8,-1.8,-0.611,33.216,-3.62,,5.535,-1.304,-19.067,1.404,18.904,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Fossil,True,588.69,83.53,16.535,66.784,3.62,,388.633,52.692,15.685,98.596,660.166,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Total generation,True,881.49,81.73,10.219,100.0,0.0,,394.168,51.388,14.992,100.0,447.161,Asia,Asia,False,True,True,True,False
+Japan,JPN,1990,Country or economy,Demand,True,881.49,81.73,10.219,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Solar,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Wind,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Hydro,False,94.42,7.53,8.666,10.361,0.504,,2.243,0.178,8.62,0.562,23.756,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Bioenergy,False,11.65,0.31,2.734,1.278,-0.008,,2.519,0.067,2.732,0.631,216.223,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Nuclear,False,208.69,14.12,7.257,22.9,0.827,,1.093,0.074,7.262,0.274,5.237,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Coal,False,127.97,6.85,5.656,14.042,0.302,,106.737,5.713,5.655,26.72,834.078,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Gas,False,187.87,12.27,6.987,20.615,0.694,,102.165,6.672,6.987,25.575,543.807,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Other fossil,False,280.71,-11.26,-3.857,30.803,-2.319,,184.707,-7.409,-3.857,46.239,657.999,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Wind and solar,True,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,"Hydro, bioenergy and other renewables",True,106.07,7.84,7.981,11.639,0.495,,4.762,0.246,5.447,1.192,44.895,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Renewables,True,106.07,7.84,7.981,11.639,0.495,,4.762,0.246,5.447,1.192,44.895,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Clean,True,314.76,21.96,7.5,34.539,1.323,,5.855,0.32,5.781,1.466,18.601,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Fossil,True,596.55,7.86,1.335,65.461,-1.323,,393.61,4.977,1.281,98.534,659.811,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Total generation,True,911.31,29.82,3.383,100.0,0.0,,399.465,5.297,1.344,100.0,438.342,Asia,Asia,False,True,True,True,False
+Japan,JPN,1991,Country or economy,Demand,True,911.31,29.82,3.383,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Solar,False,0.01,0.01,,0.001,0.001,,0.0,0.0,,0.0,0.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Wind,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Hydro,False,80.05,-14.37,-15.219,8.732,-1.629,,1.902,-0.341,-15.203,0.466,23.76,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Bioenergy,False,11.85,0.2,1.717,1.293,0.015,,2.562,0.043,1.707,0.628,216.203,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Nuclear,False,217.04,8.35,4.001,23.674,0.774,,1.137,0.044,4.026,0.279,5.239,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Coal,False,134.09,6.12,4.782,14.626,0.584,,111.842,5.105,4.783,27.425,834.082,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Gas,False,187.1,-0.77,-0.41,20.408,-0.207,,101.747,-0.418,-0.409,24.95,543.811,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Other fossil,False,286.65,5.94,2.116,31.267,0.464,,188.616,3.909,2.116,46.251,658.001,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Wind and solar,True,0.01,0.01,,0.001,0.001,,0.0,0.0,,0.0,0.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,"Hydro, bioenergy and other renewables",True,91.9,-14.17,-13.359,10.024,-1.615,,4.464,-0.298,-6.258,1.095,48.575,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Renewables,True,91.91,-14.16,-13.35,10.025,-1.614,,4.464,-0.298,-6.258,1.095,48.569,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Clean,True,308.95,-5.81,-1.846,33.699,-0.84,,5.601,-0.254,-4.338,1.373,18.129,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Fossil,True,607.84,11.29,1.893,66.301,0.84,,402.204,8.594,2.183,98.626,661.694,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Total generation,True,916.79,5.48,0.601,100.0,0.0,,407.805,8.34,2.088,100.0,444.818,Asia,Asia,False,True,True,True,False
+Japan,JPN,1992,Country or economy,Demand,True,916.79,5.48,0.601,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Solar,False,0.02,0.01,100.0,0.002,0.001,,0.001,0.001,,0.0,50.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Wind,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Hydro,False,92.58,12.53,15.653,9.997,1.265,,2.2,0.298,15.668,0.567,23.763,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Bioenergy,False,11.56,-0.29,-2.447,1.248,-0.045,,2.499,-0.063,-2.459,0.644,216.176,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Nuclear,False,247.7,30.66,14.126,26.747,3.073,,1.297,0.16,14.072,0.334,5.236,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Coal,False,143.45,9.36,6.98,15.49,0.864,,119.649,7.807,6.98,30.853,834.082,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Gas,False,186.51,-0.59,-0.315,20.139,-0.269,,101.426,-0.321,-0.315,26.154,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Other fossil,False,244.28,-42.37,-14.781,26.377,-4.89,,160.736,-27.88,-14.781,41.447,657.999,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Wind and solar,True,0.02,0.01,100.0,0.002,0.001,,0.001,0.001,,0.0,50.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,"Hydro, bioenergy and other renewables",True,104.14,12.24,13.319,11.245,1.221,,4.699,0.235,5.264,1.212,45.122,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Renewables,True,104.16,12.25,13.328,11.247,1.222,,4.7,0.236,5.287,1.212,45.123,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Clean,True,351.86,42.91,13.889,37.994,4.295,,5.997,0.396,7.07,1.546,17.044,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Fossil,True,574.24,-33.6,-5.528,62.006,-4.295,,381.811,-20.393,-5.07,98.454,664.898,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Total generation,True,926.1,9.31,1.015,100.0,0.0,,387.808,-19.997,-4.904,100.0,418.754,Asia,Asia,False,True,True,True,False
+Japan,JPN,1993,Country or economy,Demand,True,926.1,9.31,1.015,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Solar,False,0.03,0.01,50.0,0.003,0.001,,0.001,0.0,0.0,0.0,33.333,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Wind,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Hydro,False,64.46,-28.12,-30.374,6.548,-3.449,,1.532,-0.668,-30.364,0.35,23.767,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Bioenergy,False,13.47,1.91,16.522,1.368,0.12,,2.912,0.413,16.527,0.666,216.184,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Nuclear,False,258.25,10.55,4.259,26.232,-0.515,,1.352,0.055,4.241,0.309,5.235,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Coal,False,159.6,16.15,11.258,16.211,0.721,,133.119,13.47,11.258,30.439,834.079,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Gas,False,202.62,16.11,8.638,20.581,0.442,,110.187,8.761,8.638,25.195,543.811,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Other fossil,False,286.06,41.78,17.103,29.057,2.68,,188.227,27.491,17.103,43.04,657.998,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Wind and solar,True,0.03,0.01,50.0,0.003,0.001,,0.001,0.0,0.0,0.0,33.333,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,"Hydro, bioenergy and other renewables",True,77.93,-26.21,-25.168,7.916,-3.329,,4.444,-0.255,-5.427,1.016,57.026,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Renewables,True,77.96,-26.2,-25.154,7.919,-3.328,,4.445,-0.255,-5.426,1.016,57.016,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Clean,True,336.21,-15.65,-4.448,34.151,-3.843,,5.798,-0.199,-3.318,1.326,17.245,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Fossil,True,648.28,74.04,12.894,65.849,3.843,,431.533,49.722,13.023,98.674,665.658,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Total generation,True,984.49,58.39,6.305,100.0,0.0,,437.331,49.523,12.77,100.0,444.221,Asia,Asia,False,True,True,True,False
+Japan,JPN,1994,Country or economy,Demand,True,984.49,58.39,6.305,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Solar,False,0.04,0.01,33.333,0.004,0.001,,0.002,0.001,100.0,0.0,50.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Wind,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Hydro,False,78.79,14.33,22.231,7.794,1.246,,1.872,0.34,22.193,0.437,23.759,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Bioenergy,False,14.3,0.83,6.162,1.415,0.047,,3.092,0.18,6.181,0.722,216.224,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Nuclear,False,286.89,28.64,11.09,28.38,2.148,,1.502,0.15,11.095,0.351,5.235,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Coal,False,171.99,12.39,7.763,17.014,0.803,,143.453,10.334,7.763,33.483,834.078,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Gas,False,205.21,2.59,1.278,20.3,-0.281,,111.595,1.408,1.278,26.047,543.809,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Other fossil,False,253.67,-32.39,-11.323,25.094,-3.963,,166.915,-21.312,-11.322,38.96,658.001,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Wind and solar,True,0.04,0.01,33.333,0.004,0.001,,0.002,0.001,100.0,0.0,50.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,"Hydro, bioenergy and other renewables",True,93.09,15.16,19.453,9.209,1.293,,4.964,0.52,11.701,1.159,53.325,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Renewables,True,93.13,15.17,19.459,9.213,1.294,,4.966,0.521,11.721,1.159,53.323,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Clean,True,380.02,43.81,13.031,37.593,3.442,,6.468,0.67,11.556,1.51,17.02,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Fossil,True,630.87,-17.41,-2.686,62.407,-3.442,,421.963,-9.57,-2.218,98.49,668.859,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Total generation,True,1010.89,26.4,2.682,100.0,0.0,,428.431,-8.9,-2.035,100.0,423.816,Asia,Asia,False,True,True,True,False
+Japan,JPN,1995,Country or economy,Demand,True,1010.89,26.4,2.682,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Solar,False,0.05,0.01,25.0,0.005,0.001,,0.002,0.0,0.0,0.0,40.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Wind,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Hydro,False,77.17,-1.62,-2.056,7.493,-0.301,,1.834,-0.038,-2.03,0.421,23.766,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Bioenergy,False,15.25,0.95,6.643,1.481,0.066,,3.297,0.205,6.63,0.757,216.197,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Nuclear,False,296.5,9.61,3.35,28.791,0.411,,1.553,0.051,3.395,0.356,5.238,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Coal,False,181.93,9.94,5.779,17.666,0.652,,151.744,8.291,5.78,34.833,834.079,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Gas,False,217.07,11.86,5.779,21.078,0.778,,118.045,6.45,5.78,27.097,543.811,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Other fossil,False,241.88,-11.79,-4.648,23.487,-1.607,,159.157,-7.758,-4.648,36.535,658.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Wind and solar,True,0.05,0.01,25.0,0.005,0.001,,0.002,0.0,0.0,0.0,40.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,"Hydro, bioenergy and other renewables",True,92.42,-0.67,-0.72,8.974,-0.235,,5.131,0.167,3.364,1.178,55.518,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Renewables,True,92.47,-0.66,-0.709,8.979,-0.234,,5.133,0.167,3.363,1.178,55.51,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Clean,True,388.97,8.95,2.355,37.77,0.177,,6.686,0.218,3.37,1.535,17.189,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Fossil,True,640.88,10.01,1.587,62.23,-0.177,,428.946,6.983,1.655,98.465,669.308,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Total generation,True,1029.85,18.96,1.876,100.0,0.0,,435.632,7.201,1.681,100.0,423.005,Asia,Asia,False,True,True,True,False
+Japan,JPN,1996,Country or economy,Demand,True,1029.85,18.96,1.876,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Solar,False,0.1,0.05,100.0,0.009,0.004,,0.005,0.003,150.0,0.001,50.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Wind,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Hydro,False,86.44,9.27,12.012,8.194,0.701,,2.054,0.22,11.996,0.477,23.762,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Bioenergy,False,16.44,1.19,7.803,1.558,0.077,,3.554,0.257,7.795,0.825,216.18,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Nuclear,False,321.16,24.66,8.317,30.445,1.654,,1.682,0.129,8.307,0.391,5.237,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Coal,False,192.4,10.47,5.755,18.239,0.573,,160.477,8.733,5.755,37.273,834.08,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Gas,False,224.66,7.59,3.497,21.297,0.219,,122.172,4.127,3.496,28.376,543.808,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Other fossil,False,213.68,-28.2,-11.659,20.256,-3.231,,140.601,-18.556,-11.659,32.656,657.998,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Wind and solar,True,0.1,0.05,100.0,0.009,0.004,,0.005,0.003,150.0,0.001,50.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,"Hydro, bioenergy and other renewables",True,102.88,10.46,11.318,9.753,0.779,,5.608,0.477,9.296,1.303,54.51,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Renewables,True,102.98,10.51,11.366,9.762,0.783,,5.613,0.48,9.351,1.304,54.506,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Clean,True,424.14,35.17,9.042,40.207,2.437,,7.295,0.609,9.109,1.694,17.2,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Fossil,True,630.74,-10.14,-1.582,59.793,-2.437,,423.251,-5.695,-1.328,98.306,671.039,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Total generation,True,1054.88,25.03,2.43,100.0,0.0,,430.545,-5.087,-1.168,100.0,408.146,Asia,Asia,False,True,True,True,False
+Japan,JPN,1997,Country or economy,Demand,True,1054.88,25.03,2.43,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Solar,False,0.14,0.04,40.0,0.013,0.004,,0.007,0.002,40.0,0.002,50.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Wind,False,0.01,0.01,,0.001,0.001,,0.0,0.0,,0.0,0.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Hydro,False,89.08,2.64,3.054,8.406,0.212,,2.117,0.063,3.067,0.494,23.765,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Bioenergy,False,16.17,-0.27,-1.642,1.526,-0.032,,3.496,-0.058,-1.632,0.816,216.203,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Nuclear,False,325.97,4.81,1.498,30.762,0.317,,1.707,0.025,1.486,0.398,5.237,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Coal,False,196.47,4.07,2.115,18.541,0.302,,163.872,3.395,2.116,38.245,834.082,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Gas,False,235.17,10.51,4.678,22.193,0.896,,127.888,5.716,4.679,29.847,543.811,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Other fossil,False,196.65,-17.03,-7.97,18.558,-1.698,,129.396,-11.205,-7.969,30.199,658.002,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Wind and solar,True,0.15,0.05,50.0,0.014,0.005,,0.007,0.002,40.0,0.002,46.667,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,"Hydro, bioenergy and other renewables",True,105.25,2.37,2.304,9.932,0.179,,5.612,0.004,0.071,1.31,53.321,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Renewables,True,105.4,2.42,2.35,9.947,0.185,,5.619,0.006,0.107,1.311,53.311,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Clean,True,431.37,7.23,1.705,40.708,0.501,,7.326,0.031,0.425,1.71,16.983,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Fossil,True,628.29,-2.45,-0.388,59.292,-0.501,,421.155,-2.096,-0.495,98.29,670.319,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Total generation,True,1059.66,4.78,0.453,100.0,0.0,,428.481,-2.064,-0.479,100.0,404.357,Asia,Asia,False,True,True,True,False
+Japan,JPN,1998,Country or economy,Demand,True,1059.66,4.78,0.453,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Solar,False,0.22,0.08,57.143,0.02,0.007,,0.01,0.003,42.857,0.002,45.455,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Wind,False,0.04,0.03,300.0,0.004,0.003,,0.0,0.0,,0.0,0.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Hydro,False,83.79,-5.29,-5.938,7.764,-0.642,,1.991,-0.126,-5.952,0.441,23.762,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Bioenergy,False,16.49,0.32,1.979,1.528,0.002,,3.565,0.069,1.974,0.789,216.192,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Nuclear,False,317.23,-8.74,-2.681,29.396,-1.366,,1.661,-0.046,-2.695,0.368,5.236,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Coal,False,215.47,19.0,9.671,19.967,1.426,,179.719,15.847,9.67,39.769,834.079,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Gas,False,249.15,13.98,5.945,23.088,0.895,,135.49,7.602,5.944,29.982,543.809,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Other fossil,False,196.76,0.11,0.056,18.233,-0.325,,129.468,0.072,0.056,28.649,658.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Wind and solar,True,0.26,0.11,73.333,0.024,0.01,,0.011,0.004,57.143,0.002,42.308,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,"Hydro, bioenergy and other renewables",True,100.28,-4.97,-4.722,9.292,-0.64,,5.556,-0.056,-0.998,1.229,55.405,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Renewables,True,100.54,-4.86,-4.611,9.317,-0.63,,5.567,-0.052,-0.925,1.232,55.371,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Clean,True,417.77,-13.6,-3.153,38.713,-1.995,,7.228,-0.098,-1.338,1.599,17.301,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Fossil,True,661.38,33.09,5.267,61.287,1.995,,444.677,23.522,5.585,98.4,672.347,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Total generation,True,1079.15,19.49,1.839,100.0,0.0,,451.906,23.425,5.467,100.0,418.761,Asia,Asia,False,True,True,True,False
+Japan,JPN,1999,Country or economy,Demand,True,1079.15,19.49,1.839,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Solar,False,0.34,0.12,54.545,0.031,0.011,0.33,0.016,0.006,60.0,0.003,47.059,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Wind,False,0.11,0.07,175.0,0.01,0.006,0.08,0.001,0.001,,0.0,9.091,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Hydro,False,84.47,0.68,0.812,7.681,-0.083,22.02,2.007,0.016,0.804,0.43,23.76,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Bioenergy,False,16.11,-0.38,-2.304,1.465,-0.063,0.37,3.483,-0.082,-2.3,0.746,216.201,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Nuclear,False,319.12,1.89,0.596,29.02,-0.376,45.25,1.671,0.01,0.602,0.358,5.236,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Coal,False,238.24,22.77,10.568,21.665,1.698,31.81,198.711,18.992,10.568,42.575,834.079,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Gas,False,258.5,9.35,3.753,23.507,0.419,46.92,140.575,5.085,3.753,30.119,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Other fossil,False,182.78,-13.98,-7.105,16.621,-1.612,51.54,120.269,-9.199,-7.105,25.768,657.999,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Net imports,False,0.0,,,0.0,,,0.0,,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Wind and solar,True,0.45,0.19,73.077,0.041,0.017,0.41000000000000003,0.017,0.006,54.545,0.004,37.778,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,"Hydro, bioenergy and other renewables",True,100.58,0.3,0.299,9.146,-0.146,22.39,5.49,-0.066,-1.188,1.176,54.583,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Renewables,True,101.03,0.49,0.487,9.187,-0.13,22.799999999999997,5.507,-0.06,-1.078,1.18,54.509,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Clean,True,420.15,2.38,0.57,38.207,-0.506,68.05,7.179,-0.049,-0.678,1.538,17.087,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Fossil,True,679.52,18.14,2.743,61.793,0.506,130.27,459.555,14.878,3.346,98.462,676.294,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Total generation,True,1099.67,20.52,1.901,100.0,0.0,198.32000000000002,466.734,14.828,3.281,100.0,424.431,Asia,Asia,False,True,True,True,False
+Japan,JPN,2000,Country or economy,Demand,True,1099.67,20.52,1.901,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Solar,False,0.5,0.16,47.059,0.046,0.015,0.45,0.024,0.008,50.0,0.005,48.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Wind,False,0.25,0.14,127.273,0.023,0.013,0.17,0.003,0.002,200.0,0.001,12.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Hydro,False,81.54,-2.93,-3.469,7.528,-0.153,27.35,1.937,-0.07,-3.488,0.422,23.755,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Bioenergy,False,16.03,-0.08,-0.497,1.48,0.015,0.37,3.466,-0.017,-0.488,0.755,216.22,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Nuclear,False,320.54,1.42,0.445,29.594,0.574,45.91,1.679,0.008,0.479,0.366,5.238,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Coal,False,253.91,15.67,6.577,23.442,1.777,32.93,211.469,12.758,6.42,46.041,832.85,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Gas,False,256.52,-1.98,-0.766,23.683,0.176,48.06,139.498,-1.077,-0.766,30.371,543.809,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Other fossil,False,153.85,-28.93,-15.828,14.204,-2.417,44.54,101.233,-19.036,-15.828,22.04,657.998,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Wind and solar,True,0.75,0.3,66.667,0.069,0.028,0.62,0.027,0.01,58.824,0.006,36.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,"Hydro, bioenergy and other renewables",True,97.57,-3.01,-2.993,9.008,-0.138,27.720000000000002,5.403,-0.087,-1.585,1.176,55.376,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Renewables,True,98.32,-2.71,-2.682,9.077,-0.11,28.340000000000003,5.43,-0.077,-1.398,1.182,55.228,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Clean,True,418.86,-1.29,-0.307,38.671,0.464,74.25,7.108,-0.071,-0.989,1.548,16.97,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Fossil,True,664.28,-15.24,-2.243,61.329,-0.464,125.53,452.2,-7.355,-1.6,98.452,680.737,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Total generation,True,1083.14,-16.53,-1.503,100.0,0.0,199.77999999999997,459.308,-7.426,-1.591,100.0,424.052,Asia,Asia,False,True,True,True,False
+Japan,JPN,2001,Country or economy,Demand,True,1083.14,-16.53,-1.503,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Solar,False,0.69,0.19,38.0,0.063,0.017,0.64,0.033,0.009,37.5,0.007,47.826,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Wind,False,0.41,0.16,64.0,0.037,0.014,0.28,0.005,0.002,66.667,0.001,12.195,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Hydro,False,80.6,-0.94,-1.153,7.307,-0.221,27.42,1.915,-0.022,-1.136,0.4,23.759,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Bioenergy,False,16.94,0.91,5.677,1.536,0.056,0.37,3.662,0.196,5.655,0.765,216.175,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Nuclear,False,314.26,-6.28,-1.959,28.49,-1.104,45.91,1.646,-0.033,-1.965,0.344,5.238,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Coal,False,264.42,10.51,4.139,23.971,0.529,36.48,219.955,8.486,4.013,45.968,831.839,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Gas,False,252.76,-3.76,-1.466,22.914,-0.769,48.97,137.453,-2.045,-1.466,28.726,543.808,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Other fossil,False,172.99,19.14,12.441,15.683,1.479,43.88,113.827,12.594,12.441,23.788,657.998,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Wind and solar,True,1.1,0.35,46.667,0.1,0.031,0.92,0.037,0.01,37.037,0.008,33.636,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,"Hydro, bioenergy and other renewables",True,97.54,-0.03,-0.031,8.843,-0.165,27.790000000000003,5.577,0.174,3.22,1.166,57.177,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Renewables,True,98.64,0.32,0.325,8.942,-0.135,28.710000000000004,5.615,0.185,3.407,1.173,56.924,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Clean,True,412.9,-5.96,-1.423,37.432,-1.239,74.62,7.261,0.153,2.153,1.517,17.585,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Fossil,True,690.17,25.89,3.897,62.568,1.239,129.32999999999998,471.236,19.036,4.21,98.483,682.783,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Total generation,True,1103.07,19.93,1.84,100.0,0.0,203.94999999999996,478.497,19.189,4.178,100.0,433.787,Asia,Asia,False,True,True,True,False
+Japan,JPN,2002,Country or economy,Demand,True,1103.07,19.93,1.84,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Solar,False,0.95,0.26,37.681,0.087,0.024,0.86,0.045,0.012,36.364,0.009,47.368,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Wind,False,0.83,0.42,102.439,0.076,0.039,0.51,0.009,0.004,80.0,0.002,10.843,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Hydro,False,92.47,11.87,14.727,8.463,1.156,27.73,2.197,0.282,14.726,0.422,23.759,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Bioenergy,False,17.88,0.94,5.549,1.636,0.1,0.37,3.866,0.204,5.571,0.743,216.219,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Nuclear,False,230.08,-84.18,-26.787,21.058,-7.432,45.74,1.205,-0.441,-26.792,0.232,5.237,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Coal,False,292.06,27.64,10.453,26.731,2.76,38.62,242.779,22.824,10.377,46.644,831.264,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Gas,False,273.1,20.34,8.047,24.996,2.082,50.84,148.514,11.061,8.047,28.533,543.808,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Other fossil,False,185.22,12.23,7.07,16.952,1.269,41.41,121.875,8.048,7.07,23.415,658.001,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Wind and solar,True,1.78,0.68,61.818,0.163,0.063,1.37,0.055,0.018,48.649,0.011,30.899,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,"Hydro, bioenergy and other renewables",True,110.35,12.81,13.133,10.1,1.257,28.1,6.063,0.486,8.714,1.165,54.943,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Renewables,True,112.13,13.49,13.676,10.263,1.321,29.470000000000002,6.117,0.502,8.94,1.175,54.553,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Clean,True,342.21,-70.69,-17.12,31.321,-6.111,75.21000000000001,7.322,0.061,0.84,1.407,21.396,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Fossil,True,750.38,60.21,8.724,68.679,6.111,130.87,513.168,41.932,8.898,98.593,683.878,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Total generation,True,1092.59,-10.48,-0.95,100.0,0.0,206.08,520.49,41.993,8.776,100.0,476.382,Asia,Asia,False,True,True,True,False
+Japan,JPN,2003,Country or economy,Demand,True,1092.59,-10.48,-0.95,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Solar,False,1.27,0.32,33.684,0.113,0.026,1.13,0.06,0.015,33.333,0.012,47.244,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Wind,False,1.44,0.61,73.494,0.128,0.052,0.77,0.016,0.007,77.778,0.003,11.111,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Hydro,False,91.67,-0.8,-0.865,8.176,-0.287,27.76,2.178,-0.019,-0.865,0.431,23.759,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Bioenergy,False,18.05,0.17,0.951,1.61,-0.026,0.47,3.902,0.036,0.931,0.773,216.177,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Nuclear,False,285.87,55.79,24.248,25.497,4.439,47.12,1.497,0.292,24.232,0.297,5.237,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Coal,False,295.39,3.33,1.14,26.346,-0.385,40.93,245.382,2.603,1.072,48.601,830.705,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Gas,False,257.86,-15.24,-5.58,22.999,-1.997,51.0,140.227,-8.287,-5.58,27.774,543.811,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Other fossil,False,169.64,-15.58,-8.412,15.13,-1.822,41.18,111.623,-10.252,-8.412,22.109,657.999,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Wind and solar,True,2.71,0.93,52.247,0.242,0.079,1.9,0.077,0.022,40.0,0.015,28.413,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,"Hydro, bioenergy and other renewables",True,109.72,-0.63,-0.571,9.786,-0.314,28.23,6.08,0.017,0.28,1.204,55.414,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Renewables,True,112.43,0.3,0.268,10.028,-0.235,30.13,6.157,0.04,0.654,1.219,54.763,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Clean,True,398.3,56.09,16.391,35.525,4.204,77.24999999999999,7.654,0.332,4.534,1.516,19.217,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Fossil,True,722.89,-27.49,-3.663,64.475,-4.204,133.11,497.232,-15.936,-3.105,98.484,687.839,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Total generation,True,1121.19,28.6,2.618,100.0,0.0,210.36,504.886,-15.604,-2.998,100.0,450.313,Asia,Asia,False,True,True,True,False
+Japan,JPN,2004,Country or economy,Demand,True,1121.19,28.6,2.618,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Solar,False,1.63,0.36,28.346,0.141,0.028,1.42,0.077,0.017,28.333,0.014,47.239,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Wind,False,1.91,0.47,32.639,0.166,0.038,1.23,0.022,0.006,37.5,0.004,11.518,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Hydro,False,77.56,-14.11,-15.392,6.726,-1.45,27.84,1.843,-0.335,-15.381,0.346,23.762,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Bioenergy,False,21.69,3.64,20.166,1.881,0.271,0.55,4.689,0.787,20.169,0.88,216.183,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Nuclear,False,293.04,7.17,2.508,25.414,-0.083,49.58,1.535,0.038,2.538,0.288,5.238,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Coal,False,319.2,23.81,8.061,27.683,1.337,41.12,265.068,19.686,8.023,49.772,830.414,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Gas,False,253.09,-4.77,-1.85,21.949,-1.05,51.1,137.633,-2.594,-1.85,25.843,543.811,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Other fossil,False,184.95,15.31,9.025,16.04,0.91,41.16,121.697,10.074,9.025,22.851,657.999,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Wind and solar,True,3.54,0.83,30.627,0.307,0.065,2.65,0.099,0.022,28.571,0.019,27.966,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,"Hydro, bioenergy and other renewables",True,99.25,-10.47,-9.542,8.607,-1.179,28.39,6.532,0.452,7.434,1.227,65.814,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Renewables,True,102.79,-9.64,-8.574,8.914,-1.114,31.040000000000003,6.631,0.474,7.699,1.245,64.51,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Clean,True,395.83,-2.47,-0.62,34.328,-1.197,80.62,8.166,0.512,6.689,1.533,20.63,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Fossil,True,757.24,34.35,4.752,65.672,1.197,133.38,524.398,27.166,5.463,98.467,692.512,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Total generation,True,1153.07,31.88,2.843,100.0,0.0,213.99999999999997,532.563,27.677,5.482,100.0,461.865,Asia,Asia,False,True,True,True,False
+Japan,JPN,2005,Country or economy,Demand,True,1153.07,31.88,2.843,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Solar,False,2.0,0.37,22.699,0.172,0.031,1.71,0.095,0.018,23.377,0.018,47.5,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Wind,False,2.13,0.22,11.518,0.183,0.017,1.8,0.024,0.002,9.091,0.005,11.268,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Hydro,False,88.81,11.25,14.505,7.627,0.901,27.91,2.11,0.267,14.487,0.405,23.759,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Bioenergy,False,21.53,-0.16,-0.738,1.849,-0.032,0.78,4.655,-0.034,-0.725,0.894,216.21,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Nuclear,False,304.29,11.25,3.839,26.134,0.72,49.47,1.594,0.059,3.844,0.306,5.238,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Coal,False,311.34,-7.86,-2.462,26.739,-0.944,41.22,258.587,-6.481,-2.445,49.65,830.561,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Gas,False,280.04,26.95,10.648,24.051,2.102,52.53,152.288,14.655,10.648,29.24,543.808,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Other fossil,False,154.21,-30.74,-16.621,13.244,-2.796,39.83,101.47,-20.227,-16.621,19.483,657.999,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Wind and solar,True,4.13,0.59,16.667,0.355,0.048,3.51,0.119,0.02,20.202,0.023,28.814,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,"Hydro, bioenergy and other renewables",True,110.34,11.09,11.174,9.477,0.87,28.69,6.765,0.233,3.567,1.299,61.31,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Renewables,True,114.47,11.68,11.363,9.831,0.917,32.2,6.884,0.253,3.815,1.322,60.138,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Clean,True,418.76,22.93,5.793,35.965,1.637,81.66999999999999,8.478,0.312,3.821,1.628,20.245,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Fossil,True,745.59,-11.65,-1.538,64.035,-1.637,133.57999999999998,512.346,-12.052,-2.298,98.372,687.169,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Total generation,True,1164.35,11.28,0.978,100.0,0.0,215.25000000000003,520.824,-11.739,-2.204,100.0,447.309,Asia,Asia,False,True,True,True,False
+Japan,JPN,2006,Country or economy,Demand,True,1164.35,11.28,0.978,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Solar,False,2.31,0.31,15.5,0.196,0.024,1.92,0.11,0.015,15.789,0.02,47.619,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Wind,False,2.74,0.61,28.638,0.232,0.049,1.53,0.031,0.007,29.167,0.006,11.314,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Hydro,False,74.51,-14.3,-16.102,6.314,-1.313,27.53,1.77,-0.34,-16.114,0.319,23.755,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Bioenergy,False,22.2,0.67,3.112,1.881,0.032,0.91,4.8,0.145,3.115,0.865,216.216,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Nuclear,False,279.01,-25.28,-8.308,23.643,-2.491,49.47,1.461,-0.133,-8.344,0.263,5.236,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Coal,False,317.31,5.97,1.918,26.888,0.149,41.62,263.508,4.921,1.903,47.483,830.443,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Gas,False,296.85,16.81,6.003,25.154,1.103,53.03,161.43,9.142,6.003,29.089,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Other fossil,False,185.18,30.97,20.083,15.692,2.448,42.06,121.848,20.378,20.083,21.956,657.998,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Wind and solar,True,5.05,0.92,22.276,0.428,0.073,3.45,0.141,0.022,18.487,0.025,27.921,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,"Hydro, bioenergy and other renewables",True,96.71,-13.63,-12.353,8.195,-1.282,28.44,6.57,-0.195,-2.882,1.184,67.935,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Renewables,True,101.76,-12.71,-11.103,8.623,-1.208,31.89,6.711,-0.173,-2.513,1.209,65.949,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Clean,True,380.77,-37.99,-9.072,32.266,-3.699,81.36,8.172,-0.306,-3.609,1.473,21.462,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Fossil,True,799.34,53.75,7.209,67.734,3.699,136.71,546.786,34.44,6.722,98.527,684.047,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Total generation,True,1180.11,15.76,1.354,100.0,0.0,218.07,554.958,34.134,6.554,100.0,470.26,Asia,Asia,False,True,True,True,False
+Japan,JPN,2007,Country or economy,Demand,True,1180.11,15.76,1.354,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Solar,False,2.59,0.28,12.121,0.219,0.023,2.14,0.123,0.013,11.818,0.021,47.49,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Wind,False,2.94,0.2,7.299,0.248,0.016,1.76,0.033,0.002,6.452,0.006,11.224,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Hydro,False,75.16,0.65,0.872,6.35,0.036,27.56,1.786,0.016,0.904,0.311,23.763,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Bioenergy,False,21.29,-0.91,-4.099,1.799,-0.082,0.92,4.603,-0.197,-4.104,0.801,216.205,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Nuclear,False,251.74,-27.27,-9.774,21.267,-2.376,47.94,1.318,-0.143,-9.788,0.229,5.236,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Coal,False,333.7,16.39,5.165,28.191,1.303,42.02,277.133,13.625,5.171,48.243,830.485,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Gas,False,324.83,27.98,9.426,27.442,2.288,56.58,176.645,15.215,9.425,30.75,543.808,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Other fossil,False,171.45,-13.73,-7.414,14.484,-1.208,42.09,112.814,-9.034,-7.414,19.638,657.999,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Wind and solar,True,5.53,0.48,9.505,0.467,0.039,3.9000000000000004,0.156,0.015,10.638,0.027,28.21,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,"Hydro, bioenergy and other renewables",True,96.45,-0.26,-0.269,8.148,-0.047,28.48,6.389,-0.181,-2.755,1.112,66.242,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Renewables,True,101.98,0.22,0.216,8.615,-0.008,32.38,6.545,-0.166,-2.474,1.139,64.179,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Clean,True,353.72,-27.05,-7.104,29.883,-2.383,80.32000000000001,7.863,-0.309,-3.781,1.369,22.229,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Fossil,True,829.98,30.64,3.833,70.117,2.383,140.69,566.592,19.806,3.622,98.631,682.657,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Total generation,True,1183.7,3.59,0.304,100.0,0.0,221.01,574.456,19.498,3.513,100.0,485.305,Asia,Asia,False,True,True,True,False
+Japan,JPN,2008,Country or economy,Demand,True,1183.7,3.59,0.304,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Solar,False,3.05,0.46,17.761,0.274,0.055,2.63,0.145,0.022,17.886,0.028,47.541,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Wind,False,3.43,0.49,16.667,0.308,0.06,2.0,0.039,0.006,18.182,0.008,11.37,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Hydro,False,70.47,-4.69,-6.24,6.326,-0.024,27.49,1.674,-0.112,-6.271,0.326,23.755,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Bioenergy,False,20.33,-0.96,-4.509,1.825,0.026,1.0,4.395,-0.208,-4.519,0.857,216.183,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Nuclear,False,274.65,22.91,9.101,24.654,3.387,48.85,1.438,0.12,9.105,0.28,5.236,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Coal,False,312.08,-21.62,-6.479,28.014,-0.177,42.62,259.205,-17.928,-6.469,50.551,830.572,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Gas,False,324.72,-0.11,-0.034,29.148,1.706,60.19,176.586,-0.059,-0.033,34.438,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Other fossil,False,105.29,-66.16,-38.589,9.451,-5.033,41.68,69.281,-43.533,-38.588,13.511,658.002,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Wind and solar,True,6.48,0.95,17.179,0.582,0.115,4.63,0.184,0.028,17.949,0.036,28.395,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,"Hydro, bioenergy and other renewables",True,90.8,-5.65,-5.858,8.151,0.003,28.49,6.07,-0.319,-4.993,1.184,66.85,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Renewables,True,97.28,-4.7,-4.609,8.732,0.117,33.12,6.253,-0.292,-4.461,1.219,64.278,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Clean,True,371.93,18.21,5.148,33.386,3.503,81.97,7.692,-0.171,-2.175,1.5,20.681,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Fossil,True,742.09,-87.89,-10.589,66.614,-3.503,144.49,505.072,-61.52,-10.858,98.5,680.607,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Total generation,True,1114.02,-69.68,-5.887,100.0,0.0,226.46,512.764,-61.692,-10.739,100.0,460.283,Asia,Asia,False,True,True,True,False
+Japan,JPN,2009,Country or economy,Demand,True,1114.02,-69.68,-5.887,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Solar,False,3.98,0.93,30.492,0.344,0.07,3.62,0.189,0.044,30.345,0.037,47.487,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Wind,False,3.93,0.5,14.577,0.34,0.032,2.29,0.045,0.006,15.385,0.009,11.45,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Hydro,False,88.5,18.03,25.585,7.655,1.329,27.99,2.103,0.429,25.627,0.407,23.763,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Bioenergy,False,21.83,1.5,7.378,1.888,0.063,1.11,4.72,0.325,7.395,0.914,216.216,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Nuclear,False,292.36,17.71,6.448,25.29,0.636,48.96,1.531,0.093,6.467,0.296,5.237,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Coal,False,316.85,4.77,1.528,27.408,-0.606,43.6,263.088,3.883,1.498,50.942,830.323,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Gas,False,326.09,1.37,0.422,28.208,-0.94,63.65,177.331,0.745,0.422,34.336,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Other fossil,False,102.5,-2.79,-2.65,8.866,-0.585,41.69,67.445,-1.836,-2.65,13.059,658.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Wind and solar,True,7.91,1.43,22.068,0.684,0.102,5.91,0.234,0.05,27.174,0.045,29.583,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,"Hydro, bioenergy and other renewables",True,110.33,19.53,21.509,9.544,1.393,29.099999999999998,6.822,0.752,12.389,1.321,61.833,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Renewables,True,118.24,20.96,21.546,10.228,1.496,35.01,7.056,0.803,12.842,1.366,59.675,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Clean,True,410.6,38.67,10.397,35.518,2.132,83.97000000000001,8.587,0.895,11.635,1.663,20.913,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Fossil,True,745.44,3.35,0.451,64.482,-2.132,148.94,507.863,2.791,0.553,98.337,681.293,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Total generation,True,1156.04,42.02,3.772,100.0,0.0,232.91,516.45,3.686,0.719,100.0,446.741,Asia,Asia,False,True,True,True,False
+Japan,JPN,2010,Country or economy,Demand,True,1156.04,42.02,3.772,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Solar,False,5.44,1.46,36.683,0.493,0.149,4.91,0.259,0.07,37.037,0.046,47.61,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Wind,False,4.46,0.53,13.486,0.404,0.064,2.42,0.051,0.006,13.333,0.009,11.435,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Hydro,False,82.49,-6.01,-6.791,7.471,-0.184,27.77,1.96,-0.143,-6.8,0.351,23.76,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Bioenergy,False,21.11,-0.72,-3.298,1.912,0.024,1.28,4.564,-0.156,-3.305,0.818,216.201,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Nuclear,False,162.93,-129.43,-44.271,14.755,-10.535,48.96,0.853,-0.678,-44.285,0.153,5.235,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Coal,False,285.07,-31.78,-10.03,25.817,-1.591,43.6,236.663,-26.425,-10.044,42.407,830.193,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Gas,False,379.83,53.74,16.48,34.399,6.191,63.76,206.555,29.224,16.48,37.012,543.809,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Other fossil,False,162.87,60.37,58.898,14.75,5.884,41.69,107.168,39.723,58.897,19.203,657.997,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Wind and solar,True,9.9,1.99,25.158,0.897,0.213,7.33,0.309,0.075,32.051,0.055,31.212,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,"Hydro, bioenergy and other renewables",True,103.6,-6.73,-6.1,9.382,-0.162,29.05,6.524,-0.298,-4.368,1.169,62.973,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Renewables,True,113.5,-4.74,-4.009,10.279,0.051,36.38,6.833,-0.223,-3.16,1.224,60.203,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Clean,True,276.43,-134.17,-32.677,25.034,-10.484,85.34,7.686,-0.901,-10.493,1.377,27.805,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Fossil,True,827.77,82.33,11.044,74.966,10.484,149.05,550.386,42.523,8.373,98.623,664.902,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Total generation,True,1104.2,-51.84,-4.484,100.0,0.0,234.39,558.073,41.623,8.059,100.0,505.409,Asia,Asia,False,True,True,True,False
+Japan,JPN,2011,Country or economy,Demand,True,1104.2,-51.84,-4.484,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Solar,False,7.37,1.93,35.478,0.666,0.173,6.63,0.35,0.091,35.135,0.053,47.49,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Wind,False,4.73,0.27,6.054,0.427,0.023,2.56,0.054,0.003,5.882,0.008,11.416,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Hydro,False,77.1,-5.39,-6.534,6.966,-0.505,27.82,1.832,-0.128,-6.531,0.278,23.761,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Bioenergy,False,22.13,1.02,4.832,1.999,0.087,0.06,4.785,0.221,4.842,0.727,216.222,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Nuclear,False,17.99,-144.94,-88.958,1.625,-13.13,46.15,0.094,-0.759,-88.98,0.014,5.225,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Coal,False,334.3,49.23,17.269,30.202,4.385,43.6,277.533,40.87,17.269,42.166,830.191,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Gas,False,435.49,55.66,14.654,39.344,4.945,64.83,236.823,30.268,14.654,35.981,543.808,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Other fossil,False,207.77,44.9,27.568,18.771,4.021,42.02,136.713,29.545,27.569,20.771,658.002,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Wind and solar,True,12.1,2.2,22.222,1.093,0.196,9.19,0.404,0.095,30.744,0.061,33.388,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,"Hydro, bioenergy and other renewables",True,99.23,-4.37,-4.218,8.965,-0.417,27.88,6.616,0.092,1.41,1.005,66.673,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Renewables,True,111.33,-2.17,-1.912,10.058,-0.221,37.07,7.02,0.187,2.737,1.067,63.056,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Clean,True,129.32,-147.11,-53.218,11.683,-13.351,83.22,7.114,-0.572,-7.442,1.081,55.011,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Fossil,True,977.56,149.79,18.096,88.317,13.351,150.45000000000002,651.069,100.683,18.293,98.919,666.014,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Total generation,True,1106.88,2.68,0.243,100.0,0.0,233.67000000000002,658.184,100.111,17.939,100.0,594.63,Asia,Asia,False,True,True,True,False
+Japan,JPN,2012,Country or economy,Demand,True,1106.88,2.68,0.243,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Solar,False,12.91,5.54,75.17,1.187,0.521,13.6,0.613,0.263,75.143,0.095,47.483,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Wind,False,5.13,0.4,8.457,0.472,0.045,2.65,0.058,0.004,7.407,0.009,11.306,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Hydro,False,79.33,2.23,2.892,7.293,0.327,27.81,1.885,0.053,2.893,0.291,23.762,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Bioenergy,False,23.18,1.05,4.745,2.131,0.132,0.08,5.012,0.227,4.744,0.773,216.221,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Nuclear,False,14.6,-3.39,-18.844,1.342,-0.283,44.26,0.076,-0.018,-19.149,0.012,5.205,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Coal,False,362.55,28.25,8.45,33.33,3.128,45.45,300.769,23.236,8.372,46.393,829.593,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Gas,False,423.58,-11.91,-2.735,38.941,-0.403,67.74,230.347,-6.476,-2.735,35.531,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Other fossil,False,166.48,-41.29,-19.873,15.305,-3.466,42.04,109.544,-27.169,-19.873,16.897,658.001,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Wind and solar,True,18.04,5.94,49.091,1.658,0.565,16.25,0.672,0.268,66.337,0.104,37.251,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,"Hydro, bioenergy and other renewables",True,102.51,3.28,3.305,9.424,0.459,27.889999999999997,6.896,0.28,4.232,1.064,67.271,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Renewables,True,120.55,9.22,8.282,11.082,1.024,44.13999999999999,7.568,0.548,7.806,1.167,62.779,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Clean,True,135.15,5.83,4.508,12.425,0.742,88.39999999999999,7.645,0.531,7.464,1.179,56.567,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Fossil,True,952.61,-24.95,-2.552,87.575,-0.742,155.23,640.66,-10.409,-1.599,98.821,672.531,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Total generation,True,1087.76,-19.12,-1.727,100.0,0.0,243.62999999999997,648.304,-9.88,-1.501,100.0,595.999,Asia,Asia,False,True,True,True,False
+Japan,JPN,2013,Country or economy,Demand,True,1087.76,-19.12,-1.727,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Solar,False,23.55,10.64,82.417,2.216,1.029,23.34,1.119,0.506,82.545,0.178,47.516,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Wind,False,5.01,-0.12,-2.339,0.471,-0.001,2.75,0.057,-0.001,-1.724,0.009,11.377,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Hydro,False,81.71,2.38,3.0,7.689,0.396,27.87,1.941,0.056,2.971,0.309,23.755,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Bioenergy,False,23.63,0.45,1.941,2.224,0.093,0.17,5.109,0.097,1.935,0.813,216.208,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Nuclear,False,0.0,-14.6,-100.0,0.0,-1.342,44.26,0.0,-0.076,-100.0,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Coal,False,355.6,-6.95,-1.917,33.461,0.131,45.45,294.8,-5.969,-1.985,46.889,829.021,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Gas,False,450.88,27.3,6.445,42.427,3.486,73.34,245.193,14.846,6.445,38.999,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Other fossil,False,122.34,-44.14,-26.514,11.512,-3.793,42.06,80.5,-29.044,-26.514,12.804,658.002,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Wind and solar,True,28.56,10.52,58.315,2.687,1.029,26.09,1.176,0.504,75.0,0.187,41.176,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,"Hydro, bioenergy and other renewables",True,105.34,2.83,2.761,9.912,0.488,28.040000000000003,7.05,0.154,2.233,1.121,66.926,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Renewables,True,133.9,13.35,11.074,12.6,1.518,54.13,8.226,0.658,8.695,1.308,61.434,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Clean,True,133.9,-1.25,-0.925,12.6,0.175,98.39,8.226,0.581,7.6,1.308,61.434,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Fossil,True,928.82,-23.79,-2.497,87.4,-0.175,160.85000000000002,620.492,-20.168,-3.148,98.692,668.043,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Total generation,True,1062.72,-25.04,-2.302,100.0,0.0,259.24,628.718,-19.586,-3.021,100.0,591.612,Asia,Asia,False,True,True,True,False
+Japan,JPN,2014,Country or economy,Demand,True,1062.72,-25.04,-2.302,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Solar,False,34.54,10.99,46.667,3.353,1.137,34.15,1.641,0.522,46.649,0.276,47.51,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Wind,False,5.22,0.21,4.192,0.507,0.036,2.81,0.059,0.002,3.509,0.01,11.303,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Hydro,False,85.77,4.06,4.969,8.326,0.637,28.11,2.038,0.097,4.997,0.342,23.761,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Bioenergy,False,28.49,4.86,20.567,2.766,0.542,0.42,6.16,1.051,20.572,1.034,216.216,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Nuclear,False,4.52,4.52,,0.439,0.439,42.05,0.024,0.024,,0.004,5.31,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Coal,False,349.64,-5.96,-1.676,33.942,0.481,45.53,289.871,-4.929,-1.672,48.672,829.056,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Gas,False,417.5,-33.38,-7.403,40.529,-1.898,75.01,227.04,-18.153,-7.404,38.122,543.808,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Other fossil,False,104.44,-17.9,-14.631,10.139,-1.373,42.08,68.722,-11.778,-14.631,11.539,658.005,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Wind and solar,True,39.76,11.2,39.216,3.86,1.173,36.96,1.701,0.525,44.643,0.286,42.782,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,"Hydro, bioenergy and other renewables",True,114.26,8.92,8.468,11.092,1.18,28.53,8.197,1.147,16.27,1.376,71.74,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Renewables,True,154.02,20.12,15.026,14.952,2.352,65.49,9.898,1.672,20.326,1.662,64.264,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Clean,True,158.54,24.64,18.402,15.39,2.79,107.53999999999999,9.922,1.696,20.618,1.666,62.584,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Fossil,True,871.58,-57.24,-6.163,84.61,-2.79,162.62,585.633,-34.859,-5.618,98.334,671.921,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Total generation,True,1030.12,-32.6,-3.068,100.0,0.0,270.15999999999997,595.555,-33.163,-5.275,100.0,578.141,Asia,Asia,False,True,True,True,False
+Japan,JPN,2015,Country or economy,Demand,True,1030.12,-32.6,-3.068,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Solar,False,43.33,8.79,25.449,4.074,0.721,42.04,2.059,0.418,25.472,0.341,47.519,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Wind,False,5.34,0.12,2.299,0.502,-0.005,3.21,0.061,0.002,3.39,0.01,11.423,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Hydro,False,79.43,-6.34,-7.392,7.467,-0.859,28.16,1.887,-0.151,-7.409,0.313,23.757,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Bioenergy,False,23.67,-4.82,-16.918,2.225,-0.541,0.71,5.117,-1.043,-16.932,0.848,216.181,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Nuclear,False,17.68,13.16,291.15,1.662,1.223,41.48,0.093,0.069,287.5,0.015,5.26,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Coal,False,338.59,-11.05,-3.16,31.831,-2.111,45.71,280.752,-9.119,-3.146,46.54,829.18,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Gas,False,458.43,40.93,9.804,43.098,2.569,78.15,249.298,22.258,9.804,41.326,543.808,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Other fossil,False,97.23,-7.21,-6.903,9.141,-0.998,42.01,63.977,-4.745,-6.905,10.605,657.997,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Wind and solar,True,48.67,8.91,22.409,4.576,0.716,45.25,2.12,0.419,24.633,0.351,43.559,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,"Hydro, bioenergy and other renewables",True,103.1,-11.16,-9.767,9.693,-1.399,28.87,7.005,-1.192,-14.542,1.161,67.944,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Renewables,True,151.77,-2.25,-1.461,14.268,-0.684,74.11999999999999,9.125,-0.773,-7.81,1.513,60.124,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Clean,True,169.45,10.91,6.882,15.93,0.54,115.59999999999998,9.217,-0.705,-7.105,1.528,54.394,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Fossil,True,894.25,22.67,2.601,84.07,-0.54,165.87,594.028,8.395,1.433,98.472,664.275,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Total generation,True,1063.7,33.58,3.26,100.0,0.0,281.46999999999997,603.245,7.69,1.291,100.0,567.119,Asia,Asia,False,True,True,True,False
+Japan,JPN,2016,Country or economy,Demand,True,1063.7,33.58,3.26,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Solar,False,54.04,10.71,24.717,5.018,0.944,49.5,2.568,0.509,24.721,0.427,47.52,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Wind,False,6.22,0.88,16.479,0.578,0.076,3.48,0.071,0.01,16.393,0.012,11.415,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Hydro,False,79.24,-0.19,-0.239,7.358,-0.109,28.12,1.883,-0.004,-0.212,0.313,23.763,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Bioenergy,False,23.8,0.13,0.549,2.21,-0.015,1.09,5.146,0.029,0.567,0.856,216.218,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Nuclear,False,29.07,11.39,64.423,2.7,1.038,39.13,0.152,0.059,63.441,0.025,5.229,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Coal,False,363.47,24.88,7.348,33.753,1.922,46.11,301.385,20.633,7.349,50.144,829.188,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Gas,False,464.13,5.7,1.243,43.1,0.002,79.34,252.398,3.1,1.243,41.994,543.809,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Other fossil,False,56.89,-40.34,-41.489,5.283,-3.858,39.28,37.434,-26.543,-41.488,6.228,658.007,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Wind and solar,True,60.26,11.59,23.813,5.596,1.02,52.98,2.639,0.519,24.481,0.439,43.794,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,"Hydro, bioenergy and other renewables",True,103.04,-0.06,-0.058,9.569,-0.124,29.21,7.028,0.023,0.328,1.169,68.207,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Renewables,True,163.3,11.53,7.597,15.164,0.896,82.19000000000001,9.667,0.542,5.94,1.608,59.198,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Clean,True,192.37,22.92,13.526,17.864,1.934,121.32000000000001,9.819,0.602,6.531,1.634,51.042,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Fossil,True,884.49,-9.76,-1.091,82.136,-1.934,164.73000000000002,591.217,-2.811,-0.473,98.366,668.427,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Total generation,True,1076.86,13.16,1.237,100.0,0.0,286.05,601.036,-2.209,-0.366,100.0,558.138,Asia,Asia,False,True,True,True,False
+Japan,JPN,2017,Country or economy,Demand,True,1076.86,13.16,1.237,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Solar,False,61.22,7.18,13.286,5.653,0.635,56.16,2.909,0.341,13.279,0.496,47.517,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Wind,False,7.37,1.15,18.489,0.681,0.103,3.5,0.084,0.013,18.31,0.014,11.398,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Hydro,False,81.0,1.76,2.221,7.48,0.122,28.14,1.925,0.042,2.23,0.328,23.765,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Bioenergy,False,25.75,1.95,8.193,2.378,0.168,1.49,5.567,0.421,8.181,0.949,216.194,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Nuclear,False,49.11,20.04,68.937,4.535,1.835,38.04,0.257,0.105,69.079,0.044,5.233,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Coal,False,360.66,-2.81,-0.773,33.304,-0.449,46.29,299.057,-2.328,-0.772,50.992,829.194,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Gas,False,445.61,-18.52,-3.99,41.149,-1.951,80.95,242.327,-10.071,-3.99,41.319,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Other fossil,False,52.21,-4.68,-8.226,4.821,-0.462,37.3,34.354,-3.08,-8.228,5.858,657.997,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Wind and solar,True,68.59,8.33,13.823,6.334,0.738,59.66,2.993,0.354,13.414,0.51,43.636,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,"Hydro, bioenergy and other renewables",True,106.75,3.71,3.601,9.858,0.289,29.63,7.492,0.464,6.602,1.277,70.183,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Renewables,True,175.34,12.04,7.373,16.191,1.027,89.28999999999999,10.485,0.818,8.462,1.788,59.798,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Clean,True,224.45,32.08,16.676,20.726,2.862,127.33,10.742,0.923,9.4,1.832,47.859,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Fossil,True,858.48,-26.01,-2.941,79.274,-2.862,164.54000000000002,575.738,-15.479,-2.618,98.168,670.648,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Total generation,True,1082.93,6.07,0.564,100.0,0.0,291.87,586.48,-14.556,-2.422,100.0,541.568,Asia,Asia,False,True,True,True,False
+Japan,JPN,2018,Country or economy,Demand,True,1082.93,6.07,0.564,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Solar,False,67.43,6.21,10.144,6.438,0.785,63.19,3.204,0.295,10.141,0.579,47.516,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Wind,False,7.46,0.09,1.221,0.712,0.031,3.95,0.085,0.001,1.19,0.015,11.394,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Hydro,False,73.92,-7.08,-8.741,7.057,-0.423,28.14,1.756,-0.169,-8.779,0.317,23.755,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Bioenergy,False,27.6,1.85,7.184,2.635,0.257,1.95,5.967,0.4,7.185,1.078,216.196,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Nuclear,False,65.64,16.53,33.659,6.267,1.732,33.08,0.344,0.087,33.852,0.062,5.241,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Coal,False,350.77,-9.89,-2.742,33.49,0.186,47.07,290.793,-8.264,-2.763,52.523,829.013,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Gas,False,416.95,-28.66,-6.432,39.808,-1.341,82.15,226.741,-15.586,-6.432,40.954,543.809,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Other fossil,False,37.63,-14.58,-27.926,3.593,-1.228,33.08,24.761,-9.593,-27.924,4.472,658.012,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Wind and solar,True,74.89,6.3,9.185,7.15,0.816,67.14,3.289,0.296,9.89,0.594,43.918,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,"Hydro, bioenergy and other renewables",True,101.52,-5.23,-4.899,9.693,-0.165,30.09,7.723,0.231,3.083,1.395,76.074,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Renewables,True,176.41,1.07,0.61,16.843,0.652,97.23,11.013,0.528,5.036,1.989,62.428,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Clean,True,242.05,17.6,7.841,23.11,2.384,130.31,11.356,0.614,5.716,2.051,46.916,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Fossil,True,805.35,-53.13,-6.189,76.89,-2.384,162.3,542.295,-33.443,-5.809,97.949,673.366,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Total generation,True,1047.4,-35.53,-3.281,100.0,0.0,292.60999999999996,553.651,-32.829,-5.598,100.0,528.596,Asia,Asia,False,True,True,True,False
+Japan,JPN,2019,Country or economy,Demand,True,1047.4,-35.53,-3.281,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Solar,False,75.92,8.49,12.591,7.509,1.071,71.87,3.608,0.404,12.609,0.676,47.524,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Wind,False,8.41,0.95,12.735,0.832,0.12,4.12,0.096,0.011,12.941,0.018,11.415,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Hydro,False,78.33,4.41,5.966,7.748,0.691,28.14,1.861,0.105,5.979,0.349,23.758,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Bioenergy,False,30.37,2.77,10.036,3.004,0.369,2.3,6.566,0.599,10.039,1.23,216.2,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Nuclear,False,43.0,-22.64,-34.491,4.253,-2.014,33.08,0.225,-0.119,-34.593,0.042,5.233,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Coal,False,340.25,-10.52,-2.999,33.654,0.164,48.74,281.992,-8.801,-3.027,52.841,828.779,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Gas,False,409.44,-7.51,-1.801,40.497,0.689,84.62,222.657,-4.084,-1.801,41.723,543.809,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Other fossil,False,25.31,-12.32,-32.74,2.503,-1.09,32.38,16.654,-8.107,-32.741,3.121,658.001,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Wind and solar,True,84.33,9.44,12.605,8.341,1.191,75.99000000000001,3.703,0.414,12.587,0.694,43.911,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,"Hydro, bioenergy and other renewables",True,108.7,7.18,7.072,10.751,1.058,30.44,8.427,0.704,9.116,1.579,77.525,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Renewables,True,193.03,16.62,9.421,19.092,2.249,106.43,12.13,1.117,10.143,2.273,62.84,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Clean,True,236.03,-6.02,-2.487,23.345,0.235,139.51,12.356,1.0,8.806,2.315,52.349,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Fossil,True,775.0,-30.35,-3.769,76.655,-0.235,165.74,521.303,-20.992,-3.871,97.685,672.649,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Total generation,True,1011.03,-36.37,-3.472,100.0,0.0,305.25,533.659,-19.992,-3.611,100.0,527.837,Asia,Asia,False,True,True,True,False
+Japan,JPN,2020,Country or economy,Demand,True,1011.03,-36.37,-3.472,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Solar,False,84.18,8.26,10.88,8.136,0.627,78.41,4.0,0.392,10.865,0.751,47.517,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Wind,False,9.54,1.13,13.436,0.922,0.09,4.26,0.108,0.012,12.5,0.02,11.321,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Hydro,False,79.63,1.3,1.66,7.696,-0.052,28.03,1.892,0.031,1.666,0.355,23.76,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Bioenergy,False,34.79,4.42,14.554,3.362,0.358,2.93,7.522,0.956,14.56,1.413,216.212,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Nuclear,False,61.22,18.22,42.372,5.917,1.664,33.08,0.321,0.096,42.667,0.06,5.243,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Coal,False,348.26,8.01,2.354,33.659,0.005,50.57,288.222,6.23,2.209,54.133,827.606,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Gas,False,385.78,-23.66,-5.779,37.285,-3.212,78.97,209.791,-12.866,-5.778,39.402,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Other fossil,False,31.27,5.96,23.548,3.022,0.519,33.16,20.576,3.922,23.55,3.865,658.011,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Wind and solar,True,93.72,9.39,11.135,9.058,0.717,82.67,4.109,0.406,10.964,0.772,43.843,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,"Hydro, bioenergy and other renewables",True,114.42,5.72,5.262,11.059,0.308,30.96,9.414,0.987,11.712,1.768,82.276,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Renewables,True,208.14,15.11,7.828,20.117,1.025,113.63000000000001,13.522,1.392,11.476,2.54,64.966,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Clean,True,269.36,33.33,14.121,26.033,2.688,146.70999999999998,13.843,1.487,12.035,2.6,51.392,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Fossil,True,765.31,-9.69,-1.25,73.967,-2.688,162.7,518.589,-2.714,-0.521,97.4,677.62,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Total generation,True,1034.67,23.64,2.338,100.0,0.0,309.40999999999997,532.431,-1.228,-0.23,100.0,514.59,Asia,Asia,False,True,True,True,False
+Japan,JPN,2021,Country or economy,Demand,True,1034.67,23.64,2.338,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Solar,False,91.07,6.89,8.185,8.752,0.616,83.06,4.328,0.328,8.2,0.8,47.524,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Wind,False,9.42,-0.12,-1.258,0.905,-0.017,4.48,0.108,0.0,0.0,0.02,11.465,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Hydro,False,74.87,-4.76,-5.978,7.195,-0.501,28.11,1.779,-0.113,-5.973,0.329,23.761,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Bioenergy,False,37.83,3.04,8.738,3.636,0.274,4.23,8.179,0.657,8.734,1.512,216.204,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Nuclear,False,51.77,-9.45,-15.436,4.975,-0.942,33.08,0.271,-0.05,-15.576,0.05,5.235,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Coal,False,350.99,2.73,0.784,33.731,0.072,53.33,289.965,1.743,0.605,53.621,826.135,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Gas,False,378.84,-6.94,-1.799,36.407,-0.878,77.4,206.017,-3.774,-1.799,38.097,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Other fossil,False,45.78,14.51,46.402,4.4,1.378,31.17,30.123,9.547,46.399,5.57,657.995,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Wind and solar,True,100.49,6.77,7.224,9.657,0.599,87.54,4.436,0.327,7.958,0.82,44.144,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,"Hydro, bioenergy and other renewables",True,112.7,-1.72,-1.503,10.831,-0.228,32.34,9.958,0.544,5.779,1.841,88.358,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Renewables,True,213.19,5.05,2.426,20.488,0.371,119.88000000000001,14.394,0.872,6.449,2.662,67.517,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Clean,True,264.96,-4.4,-1.634,25.463,-0.57,152.96,14.665,0.822,5.938,2.712,55.348,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Fossil,True,775.61,10.3,1.346,74.537,0.57,161.90000000000003,526.105,7.516,1.449,97.288,678.311,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Total generation,True,1040.57,5.9,0.57,100.0,0.0,314.86,540.77,8.339,1.566,100.0,519.686,Asia,Asia,False,True,True,True,False
+Japan,JPN,2022,Country or economy,Demand,True,1040.57,5.9,0.57,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Solar,False,96.36,5.29,5.809,9.572,0.82,87.07,4.579,0.251,5.799,0.923,47.52,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Wind,False,9.96,0.54,5.732,0.989,0.084,5.37,0.114,0.006,5.556,0.023,11.446,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Hydro,False,74.53,-0.34,-0.454,7.403,0.208,28.17,1.771,-0.008,-0.45,0.357,23.762,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Bioenergy,False,42.01,4.18,11.049,4.173,0.537,4.65,9.083,0.904,11.053,1.832,216.21,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Nuclear,False,77.46,25.69,49.623,7.694,2.719,33.08,0.406,0.135,49.815,0.082,5.241,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Coal,False,326.93,-24.06,-6.855,32.474,-1.257,55.62,269.881,-20.084,-6.926,54.422,825.501,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Gas,False,346.98,-31.86,-8.41,34.466,-1.941,79.92,188.691,-17.326,-8.41,38.05,543.809,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Other fossil,False,32.5,-13.28,-29.008,3.228,-1.172,22.76,21.385,-8.738,-29.008,4.312,658.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Wind and solar,True,106.32,5.83,5.802,10.561,0.904,92.44,4.693,0.257,5.794,0.946,44.14,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,"Hydro, bioenergy and other renewables",True,116.54,3.84,3.407,11.576,0.745,32.82,10.853,0.895,8.988,2.189,93.127,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Renewables,True,222.86,9.67,4.536,22.137,1.649,125.25999999999999,15.547,1.153,8.01,3.135,69.761,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Clean,True,300.32,35.36,13.345,29.831,4.368,158.34,15.952,1.287,8.776,3.217,53.117,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Fossil,True,706.41,-69.2,-8.922,70.169,-4.368,158.29999999999998,479.957,-46.148,-8.772,96.783,679.431,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Total generation,True,1006.73,-33.84,-3.252,100.0,0.0,316.64,495.909,-44.861,-8.296,100.0,492.594,Asia,Asia,False,True,True,True,False
+Japan,JPN,2023,Country or economy,Demand,True,1006.73,-33.84,-3.252,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Solar,False,96.7,0.34,0.353,9.514,-0.058,89.6,4.595,0.016,0.349,0.935,47.518,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Wind,False,11.54,1.58,15.863,1.135,0.146,5.86,0.133,0.019,16.667,0.027,11.525,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Hydro,False,79.45,4.92,6.601,7.817,0.414,28.23,1.888,0.117,6.606,0.384,23.763,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Bioenergy,False,45.42,3.41,8.117,4.469,0.296,5.06,9.82,0.737,8.114,1.998,216.204,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Nuclear,False,84.91,7.45,9.618,8.354,0.66,33.08,0.445,0.039,9.606,0.091,5.241,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Coal,False,327.13,0.2,0.061,32.185,-0.289,55.25,269.887,0.006,0.002,54.91,825.015,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Gas,False,346.24,-0.74,-0.213,34.066,-0.4,81.48,188.288,-0.403,-0.214,38.308,543.808,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Other fossil,False,25.0,-7.5,-23.077,2.46,-0.768,20.98,16.45,-4.935,-23.077,3.347,658.0,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Wind and solar,True,108.24,1.92,1.806,10.649,0.088,95.46,4.728,0.035,0.746,0.962,43.681,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,"Hydro, bioenergy and other renewables",True,124.87,8.33,7.148,12.286,0.71,33.29,11.708,0.855,7.878,2.382,93.762,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Renewables,True,233.11,10.25,4.599,22.935,0.798,128.75,16.436,0.889,5.718,3.344,70.507,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Clean,True,318.02,17.7,5.894,31.289,1.458,161.83,16.88,0.928,5.817,3.434,53.078,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Fossil,True,698.37,-8.04,-1.138,68.711,-1.458,157.71,474.625,-5.332,-1.111,96.566,679.618,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Total generation,True,1016.39,9.66,0.96,100.0,0.0,319.54,491.506,-4.403,-0.888,100.0,483.58,Asia,Asia,False,True,True,True,False
+Japan,JPN,2024,Country or economy,Demand,True,1016.39,9.66,0.96,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Solar,False,101.06,4.36,4.509,9.812,0.298,92.21,4.802,0.207,4.505,0.977,47.516,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Wind,False,12.85,1.31,11.352,1.248,0.113,6.24,0.148,0.015,11.278,0.03,11.518,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Hydro,False,73.9,-5.55,-6.986,7.175,-0.642,28.3,1.756,-0.132,-6.992,0.357,23.762,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Bioenergy,False,54.92,9.5,20.916,5.332,0.863,6.06,11.874,2.054,20.916,2.415,216.205,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Nuclear,False,94.09,9.18,10.811,9.135,0.781,33.08,0.493,0.048,10.787,0.1,5.24,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Coal,False,330.12,2.99,0.914,32.051,-0.134,54.58,272.292,2.405,0.891,55.38,824.827,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Gas,False,337.64,-8.6,-2.484,32.782,-1.284,82.36,183.612,-4.676,-2.483,37.344,543.81,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Other fossil,False,25.39,0.39,1.56,2.465,0.005,20.08,16.707,0.257,1.562,3.398,658.015,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Net imports,False,0.0,0.0,,0.0,0.0,,0.0,0.0,,0.0,,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Wind and solar,True,113.91,5.67,5.238,11.06,0.411,98.44999999999999,4.95,0.222,4.695,1.007,43.455,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,"Hydro, bioenergy and other renewables",True,128.82,3.95,3.163,12.507,0.221,34.36,13.63,1.922,16.416,2.772,105.807,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Renewables,True,242.73,9.62,4.127,23.567,0.632,132.81,18.58,2.144,13.045,3.779,76.546,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Clean,True,336.82,18.8,5.912,32.702,1.413,165.89,19.073,2.193,12.992,3.879,56.627,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Fossil,True,693.15,-5.22,-0.747,67.298,-1.413,157.01999999999998,472.61,-2.015,-0.425,96.121,681.829,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Total generation,True,1029.97,13.58,1.336,100.0,0.0,322.90999999999997,491.683,0.177,0.036,100.0,477.376,Asia,Asia,False,True,True,True,False
+Japan,JPN,2025,Country or economy,Demand,True,1029.97,13.58,1.336,100.0,0.0,,,,,,,Asia,Asia,False,True,True,True,False
