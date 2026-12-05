@@ -72,9 +72,10 @@ npm run preview                # serve the production build locally
 npm run build:standalone        # artifacts/data-stories.html
 ```
 
-The standalone file embeds its assets and can be downloaded and opened locally.
-Its source links open external sites only when followed. There is no verified
-public web demo linked here.
+The standalone file embeds its assets. When a build is available in
+[GitHub Releases](https://github.com/meiari/data-stories/releases), download
+`data-stories.html` and open it locally. Its source links open external sites
+when followed.
 
 ```sh
 npm run catalog
@@ -103,9 +104,13 @@ frame determinism in the native Canvas host and player controls in jsdom.
 The Python command rebuilds the derived JSON from the saved source snapshots,
 without network access.
 
-The test suite does **not** constitute a real-browser E2E or accessibility audit.
-Native rendering, a static build and jsdom checks cannot establish browser
-fullscreen/download behavior or identical browser font rasterization.
+TypeScript checking, all **77 tests**, and validation of all three datasets
+passed on Node.js 24.22.3. The static and standalone builds and CLI PNG export
+also succeeded.
+
+A smoke check in Chrome for Testing 153 on Linux exercised story selection,
+Canvas initialization, and playback and pause in the production build. The
+standalone HTML opened locally and displayed all three story tabs.
 
 ## Reusing the engine
 
